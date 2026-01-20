@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+import "src/main/proto/User.proto";
+
+message Team {
+  string teamId = 1;
+  string teamName = 2;
+  User teamLead = 3;
+  int32 members = 4;
+  repeated User member = 5;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+import "src/main/proto/Team.proto";
+
+/*
+ * Mapping between User and Team
+ * This acts like a join table:
+ * user_id <-> team_id
+ */
+message UserTeamMapping {
+  Team team = 1;
+  int32 user_id = 2;
+}

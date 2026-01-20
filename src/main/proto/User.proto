@@ -1,0 +1,16 @@
+syntax = "proto3";
+import "google/protobuf/timestamp.proto";
+
+message User {
+  int32 id = 1;
+  string name = 2;
+  Profile profile = 4;
+  int64 price = 7;
+  google.protobuf.Timestamp addedTime = 8;
+}
+
+message Profile {
+  int32 matchesPlayed = 1;
+  int32 matchesWon = 2;
+  int32 manOfTheMatchbagged = 3;
+}
